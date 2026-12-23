@@ -1,0 +1,17 @@
+[project]
+name = "ai-data-workbench"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "0010 Yu Haoye", email = "0010@qiyuan.example.com" }
+]
+requires-python = ">=3.12"
+dependencies = []
+
+[project.scripts]
+ai-data-workbench = "ai_data_workbench:main"
+
+[build-system]
+requires = ["uv_build>=0.13.9,<0.14.0"]
+build-backend = "uv_build"
