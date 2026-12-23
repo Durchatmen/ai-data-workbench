@@ -8,6 +8,14 @@ wheels/
 
 # Virtual environments
 .venv
+node_modules/
+.runtime/
+.env
+frontend/.env.local
 
 # OpenSpec local artifacts
 openspec/
+
+# Local delivery artifacts
+/docs/
+/output/
